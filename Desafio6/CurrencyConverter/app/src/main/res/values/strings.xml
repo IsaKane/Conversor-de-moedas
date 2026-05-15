@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Conversor de Moedas</string>
+    <string name="title_home">Início</string>
+    <string name="title_converter">Converter</string>
+    <string name="title_checklist">Checklist</string>
+    <string name="title_search">Buscar</string>
+</resources>

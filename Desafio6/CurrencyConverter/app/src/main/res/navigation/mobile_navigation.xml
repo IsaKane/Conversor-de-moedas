@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.desafio06.currencyconverter.ui.home.HomeFragment"
+        android:label="@string/title_home" />
+
+    <fragment
+        android:id="@+id/navigation_converter"
+        android:name="com.desafio06.currencyconverter.ui.converter.ConverterFragment"
+        android:label="@string/title_converter" />
+
+    <fragment
+        android:id="@+id/navigation_checklist"
+        android:name="com.desafio06.currencyconverter.ui.checklist.ChecklistFragment"
+        android:label="@string/title_checklist" />
+
+    <fragment
+        android:id="@+id/navigation_search"
+        android:name="com.desafio06.currencyconverter.ui.search.SearchFragment"
+        android:label="@string/title_search" />
+
+</navigation>
